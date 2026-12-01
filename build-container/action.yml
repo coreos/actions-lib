@@ -90,7 +90,7 @@ runs:
       shell: bash
       run: |
         sudo apt-get update
-        sudo apt-get -y install qemu-user-static
+        sudo apt-get -y install qemu-user-binfmt
     - name: Build container
       shell: bash
       run: |
